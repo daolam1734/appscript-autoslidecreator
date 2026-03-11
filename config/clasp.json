@@ -1,0 +1,13 @@
+{
+  "scriptId": "<YOUR_SCRIPT_ID>",
+  "rootDir": ".",
+  "filePushOrder": [
+    "sidebar.html",
+    "constants.gs",
+    "utils.gs",
+    "llm-service.gs",
+    "slides-service.gs",
+    "ui-service.gs",
+    "main.gs"
+  ]
+}

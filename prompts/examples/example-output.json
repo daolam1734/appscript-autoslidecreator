@@ -1,0 +1,46 @@
+{
+  "title": "Giới thiệu về Trí tuệ nhân tạo",
+  "slides": [
+    {
+      "title": "Trí tuệ nhân tạo (AI)",
+      "content": [
+        "Lĩnh vực khoa học máy tính",
+        "Tạo hệ thống thông minh như con người"
+      ],
+      "notes": "Slide tiêu đề – giới thiệu tổng quan về AI",
+      "image_prompt": "A futuristic artificial intelligence brain concept with neural networks, blue and white color scheme, professional presentation style"
+    },
+    {
+      "title": "Lịch sử phát triển AI",
+      "content": [
+        "Hội nghị Dartmouth 1956 – khởi đầu AI",
+        "Nhiều giai đoạn phát triển qua các thập kỷ",
+        "Từ AI mùa đông đến đột phá Deep Learning"
+      ],
+      "notes": "AI bắt đầu từ năm 1956 tại hội nghị Dartmouth, trải qua nhiều thăng trầm trước khi bùng nổ với Deep Learning",
+      "image_prompt": "A timeline showing the evolution of artificial intelligence from 1956 to present, milestone markers, clean infographic style"
+    },
+    {
+      "title": "Các nhánh chính của AI",
+      "content": [
+        "Machine Learning – Học máy",
+        "Deep Learning – Học sâu",
+        "NLP – Xử lý ngôn ngữ tự nhiên",
+        "Computer Vision – Thị giác máy tính"
+      ],
+      "notes": "Bốn nhánh chính của AI, mỗi nhánh có ứng dụng và phương pháp riêng biệt",
+      "image_prompt": "A mind map diagram showing four branches of AI: machine learning, deep learning, NLP, computer vision, modern flat design"
+    },
+    {
+      "title": "Ứng dụng AI trong thực tế",
+      "content": [
+        "Y tế: chẩn đoán bệnh, phát triển thuốc",
+        "Giáo dục: cá nhân hoá học tập",
+        "Tài chính: phát hiện gian lận",
+        "Giao thông: xe tự lái"
+      ],
+      "notes": "AI đang được ứng dụng rộng rãi, mang lại giá trị lớn cho nhiều ngành công nghiệp",
+      "image_prompt": "Icons representing AI applications: healthcare with stethoscope, education with book, finance with chart, transportation with car, clean vector style"
+    }
+  ]
+}

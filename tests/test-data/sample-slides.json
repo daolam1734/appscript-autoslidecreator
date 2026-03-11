@@ -1,0 +1,46 @@
+{
+  "title": "Sample Presentation – Trí tuệ nhân tạo",
+  "slides": [
+    {
+      "title": "Trí tuệ nhân tạo (AI)",
+      "content": [
+        "Lĩnh vực khoa học máy tính",
+        "Tạo hệ thống thông minh"
+      ],
+      "notes": "Slide tiêu đề",
+      "image_prompt": "Futuristic AI brain concept"
+    },
+    {
+      "title": "Lịch sử phát triển",
+      "content": [
+        "Hội nghị Dartmouth 1956",
+        "Nhiều giai đoạn phát triển",
+        "Đột phá Deep Learning"
+      ],
+      "notes": "Lịch sử AI từ 1956 đến nay",
+      "image_prompt": "Timeline of AI history"
+    },
+    {
+      "title": "Các nhánh chính",
+      "content": [
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "Computer Vision"
+      ],
+      "notes": "Bốn nhánh chính của AI",
+      "image_prompt": "Mind map of AI branches"
+    },
+    {
+      "title": "Ứng dụng thực tế",
+      "content": [
+        "Y tế",
+        "Giáo dục",
+        "Tài chính",
+        "Giao thông"
+      ],
+      "notes": "AI ứng dụng rộng rãi trong nhiều lĩnh vực",
+      "image_prompt": "Icons of AI applications in various industries"
+    }
+  ]
+}

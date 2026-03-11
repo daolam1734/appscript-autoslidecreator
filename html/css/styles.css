@@ -1,0 +1,137 @@
+/* Auto‑Slide Creator – styles.css */
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 12px;
+  margin: 0;
+  color: #333;
+  font-size: 13px;
+}
+
+h3 {
+  color: #202124;
+  font-size: 16px;
+  margin-top: 0;
+}
+
+/* Form elements */
+.section {
+  margin-bottom: 16px;
+}
+
+.section label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: #5f6368;
+}
+
+textarea {
+  width: 100%;
+  min-height: 150px;
+  resize: vertical;
+  font-size: 13px;
+  padding: 8px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #4285f4;
+  box-shadow: 0 0 0 2px rgba(66, 133, 244, 0.2);
+}
+
+select,
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #4285f4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #3367d6;
+}
+
+.btn-primary:disabled {
+  background-color: #dadce0;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: none;
+  border: 1px solid #dadce0;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #5f6368;
+  transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #f1f3f4;
+}
+
+/* Result messages */
+.result {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.result.success {
+  background-color: #e6f4ea;
+  border: 1px solid #34a853;
+  color: #137333;
+}
+
+.result.error {
+  background-color: #fce8e6;
+  border: 1px solid #ea4335;
+  color: #c5221f;
+}
+
+/* Loader */
+.loader {
+  text-align: center;
+  margin-top: 12px;
+  color: #5f6368;
+  font-size: 13px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 11px;
+  color: #9aa0a6;
+}
+
+a {
+  color: #4285f4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

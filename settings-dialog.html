@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <base target="_top">
+  <link rel="stylesheet" href="https://ssl.gstatic.com/docs/script/css/add-ons1.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 13px;
+      box-sizing: border-box;
+    }
+
+    .form-group .hint {
+      font-size: 11px;
+      color: #888;
+      margin-top: 2px;
+    }
+
+    .status {
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    .status.ok {
+      color: #34a853;
+    }
+
+    .status.missing {
+      color: #ea4335;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      margin-top: 20px;
+    }
+
+    .btn-save {
+      background-color: #4285f4;
+      color: white;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .btn-save:hover {
+      background-color: #3367d6;
+    }
+
+    .btn-cancel {
+      background: none;
+      border: 1px solid #ccc;
+      padding: 8px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 13px;
+      color: #666;
+    }
+
+    .message {
+      margin-top: 12px;
+      padding: 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      display: none;
+    }
+
+    .message.success {
+      background-color: #e6f4ea;
+      color: #137333;
+    }
+
+    .message.error {
+      background-color: #fce8e6;
+      color: #c5221f;
+    }
+  </style>
+</head>
+
+<body>
+  <h3 style="margin-top: 0;">Cài đặt</h3>
+
+  <div class="form-group">
+    <label for="apiKey">LLM API Key (Gemini/OpenAI):</label>
+    <input type="password" id="apiKey" placeholder="Nhập API key dùng chung...">
+    <div class="status" id="apiKeyStatus"></div>
+    <div class="hint">🔐 API key dùng chung cho mọi người dùng - được lưu trong ScriptProperties.</div>
+  </div>
+
+  <div class="form-group">
+    <label for="unsplashKey">Unsplash API Key (Access Key):</label>
+    <input type="password" id="unsplashKey" placeholder="Nhập Unsplash Access Key dùng chung...">
+    <div class="status" id="unsplashKeyStatus"></div>
+    <div class="hint">🌐 API key dùng chung - áp dụng cho tất cả người dùng add-on. Lấy tại <a
+        href="https://unsplash.com/developers" target="_blank">Unsplash Developers</a>.</div>
+  </div>
+
+  <div class="form-group">
+    <label for="provider">LLM Provider:</label>
+    <select id="provider">
+      <option value="gemini">Google Gemini</option>
+      <option value="openai">OpenAI GPT</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="maxSlides">Số slide tối đa mặc định:</label>
+    <input type="number" id="maxSlides" value="10" min="1" max="30">
+  </div>
+
+  <div class="btn-row">
+    <button class="btn-cancel" onclick="google.script.host.close()">Huỷ</button>
+    <button class="btn-save" onclick="saveSettings()">Lưu</button>
+  </div>
+
+  <div class="message" id="message"></div>
+
+  <script>
+    google.script.run
+      .withSuccessHandler(function (settings) {
+        if (settings) {
+          document.getElementById('maxSlides').value = settings.maxSlides || 10;
+          document.getElementById('provider').value = settings.provider || 'gemini';
+
+          document.getElementById('apiKeyStatus').textContent = settings.hasApiKey ? '✅ Đã cấu hình LLM API key' : '⚠️ Chưa cấu hình LLM API key';
+          document.getElementById('apiKeyStatus').className = 'status ' + (settings.hasApiKey ? 'ok' : 'missing');
+
+          document.getElementById('unsplashKeyStatus').textContent = settings.hasUnsplashKey ? '✅ Đã cấu hình Unsplash Key' : '⚠️ Chưa cấu hình Unsplash Key';
+          document.getElementById('unsplashKeyStatus').className = 'status ' + (settings.hasUnsplashKey ? 'ok' : 'missing');
+        }
+      })
+      .getCurrentSettings();
+
+    function saveSettings() {
+      var data = {
+        apiKey: document.getElementById('apiKey').value,
+        unsplashKey: document.getElementById('unsplashKey').value,
+        maxSlides: document.getElementById('maxSlides').value,
+        provider: document.getElementById('provider').value
+      };
+
+      google.script.run
+        .withSuccessHandler(function (result) {
+          var msgEl = document.getElementById('message');
+          msgEl.textContent = result.success ? '✅ ' + result.message : '❌ ' + result.error;
+          msgEl.className = 'message ' + (result.success ? 'success' : 'error');
+          msgEl.style.display = 'block';
+        })
+        .withFailureHandler(function (error) {
+          var msgEl = document.getElementById('message');
+          msgEl.textContent = '❌ Lỗi: ' + error.message;
+          msgEl.className = 'message error';
+          msgEl.style.display = 'block';
+        })
+        .handleSaveSettings(data);
+    }
+  </script>
+</body>
+
+</html>

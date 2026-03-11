@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# API Keys (KHÔNG commit key thật)
+config/api-keys.json
+
+# clasp
+.clasp.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

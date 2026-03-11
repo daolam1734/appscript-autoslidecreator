@@ -1,0 +1,18 @@
+Chương 1: Giới thiệu về Trí tuệ nhân tạo
+
+Trí tuệ nhân tạo (AI) là một lĩnh vực của khoa học máy tính tập trung vào việc tạo ra các hệ thống có khả năng thực hiện các nhiệm vụ thường đòi hỏi trí thông minh của con người.
+
+1.1 Lịch sử phát triển
+AI được khởi đầu từ hội nghị Dartmouth năm 1956. Từ đó đến nay, AI đã trải qua nhiều giai đoạn phát triển.
+
+1.2 Các nhánh chính
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Computer Vision
+
+1.3 Ứng dụng
+- Y tế
+- Giáo dục
+- Tài chính
+- Giao thông
